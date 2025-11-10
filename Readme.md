@@ -1,4 +1,4 @@
-# Rosetta - Korean Novel Translation System
+# Rosetta
 
 A Python application that scrapes, translates, and polishes Korean web novels into English using the Google Gemini API. Designed to prepare translated content for the Babel backend database.
 
